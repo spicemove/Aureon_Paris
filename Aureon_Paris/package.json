@@ -1,0 +1,8 @@
+{
+  "name": "maison-aura",
+  "version": "1.0.0",
+  "description": "Maison Aura luxury fragrance store",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}
